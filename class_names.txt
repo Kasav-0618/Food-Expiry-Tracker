@@ -1,0 +1,7 @@
+apple
+banana
+bread
+cheese
+milk
+orange
+tomato
